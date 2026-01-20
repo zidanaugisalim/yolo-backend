@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 5
+names: ['AC', 'HandPhone', 'objects', 'paper', 'person']
+
+roboflow:
+  workspace: tugas-970mu
+  project: tugas-ai-bhpw7
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/tugas-970mu/tugas-ai-bhpw7/dataset/3
